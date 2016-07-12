@@ -25,4 +25,4 @@ system needs to provide following APIs
 • API to generate a “per-card report” on demand: It should prints the following information on
 console:
 Card <number> used to travel from station <source_station> to station
-<destination_station>. Fare is Rs <<x>> and balance on the card is <<Rs x>>
+<destination_station>. Fare is Rs x and balance on the card is Rs x

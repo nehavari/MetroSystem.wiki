@@ -21,8 +21,8 @@ Weekend – Rs. 5.5 * (Number of station traveled if it's Saturday or Sunday)
 (* there can be more such fare strategies in future) 
 Additionally, system needs to have functionality to generate some statistics/reports defined below. So,
 system needs to provide following APIs
-• API to get total foot-fall (swipe-in + swipe-out) for a given station.
-• API to generate a “per-card report” on demand: It should prints the following information on
+* • API to get total foot-fall (swipe-in + swipe-out) for a given station.
+* • API to generate a “per-card report” on demand: It should prints the following information on
 console:
 Card <number> used to travel from station <source_station> to station
 <destination_station>. Fare is Rs x and balance on the card is Rs x
